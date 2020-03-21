@@ -9,6 +9,24 @@
 
 ## Nicht registrierter User (NoName):
 
-* Als NoName möchte ich einen Ort auswählen und virtuell besuchen ohne mich zu registrieren.
-* Als NoName möchte ich trotzdem Favoriten speichern können und danach weiter verwenden können (bspw. per E-Mail versenden oder direkt rauskopieren können)
-* Als NoName möchte ich einen Link generieren können, um ihn danach bei Instagram teilen zu können.
+Als NoName möchte ich ...
+* ... einen Ort auswählen und virtuell besuchen ohne mich zu registrieren.
+* ... trotzdem Favoriten speichern können und danach weiter verwenden können (bspw. per E-Mail versenden oder direkt rauskopieren können)
+* ... einen Link generieren können, um ihn danach bei Instagram teilen zu können.
+* ... eine virtuelle Tour (hashtag-Tour) machen, um mich entspannt in verschiedene Orte zu begeben.
+* ... anderen Content validieren
+
+## Registrierter User (Regis):
+
+Als Regis möchte ich zusätzlich ...
+* Content hochladen
+* Content aussuchen
+* Hashtags und Beschreibungen zu Content hinzufügen
+* Favoriten über die Session hinaus sehen können
+* selbst erstellten Content sehen und bearbeiten können
+* Anfragen an die Community schicken, damit Leute, die an bestimmten Orten sind, Content beisteuern
+* eine "öffentliche Karte" von meinem Content für andere zur Verfügung stellen können
+
+## Sonstige Anmerkungen:
+* Touren werden dynamisch / automatisch erstellt
+* Je mehr guten Content ich hochlade, umso höher werden meine Beiträge gerankt
