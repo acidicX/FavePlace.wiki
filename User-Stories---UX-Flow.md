@@ -15,6 +15,7 @@ Als NoName möchte ich ...
 * ... einen Link generieren können, um ihn danach bei Instagram teilen zu können.
 * ... eine virtuelle Tour (hashtag-Tour) machen, um mich entspannt in verschiedene Orte zu begeben.
 * ... anderen Content validieren
+* ... die Kartenansicht ähnlich benutzen können, wie ich es von anderen digitalen Karten gewohnt bin
 
 ## Registrierter User (Regis):
 
