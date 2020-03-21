@@ -28,6 +28,8 @@ Als Regis möchte ich zusätzlich ...
 * selbst erstellten Content sehen und bearbeiten können
 * Anfragen an die Community schicken, damit Leute, die an bestimmten Orten sind, Content beisteuern
 * eine "öffentliche Karte" von meinem Content für andere zur Verfügung stellen können
+* über eine Posting Anfrage anderer Regis benachrichtigt werden, wenn ich in der Nähe bin
+* Benachrichtigungen über bspw. Likes zum eigenen Content bekommen.
 
 ## Sonstige Anmerkungen:
 * Touren werden dynamisch / automatisch erstellt
