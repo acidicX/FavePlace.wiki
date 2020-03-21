@@ -39,5 +39,5 @@ Als Regis möchte ich zusätzlich ...
 * Regis stellt Anfrage indem er einen Ort auf der Karte markiert und eine Beschreibung dazu angibt
 * alle User, die sich auf die Seite begeben, können mit Ihrer IP Adresse auf die örtliche Nähe zu der Anfrage geprüft werden
 * allen Usern in der Nähe (NoName + Regis) wird die Anfrage gezeigt
-* User posten den jeweiligen Content der angegefragt wurde
+* User posten den jeweiligen Content der angegefragt wurde, NoNames müssen sich vorher registrieren.
 * Anfragender ist happy
