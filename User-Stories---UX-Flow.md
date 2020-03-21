@@ -14,6 +14,7 @@ Als NoName möchte ich ...
 * ... trotzdem Favoriten speichern können und danach weiter verwenden können (bspw. per E-Mail versenden oder direkt rauskopieren können)
 * ... einen Link generieren können, um ihn danach bei Instagram teilen zu können.
 * ... eine virtuelle Tour (hashtag-Tour) machen, um mich entspannt in verschiedene Orte zu begeben.
+* ... die virtuelle Tour per "Weiter" Knopf fortsetzen können.
 * ... anderen Content validieren
 * ... die Kartenansicht ähnlich benutzen können, wie ich es von anderen digitalen Karten gewohnt bin
 
