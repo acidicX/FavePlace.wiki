@@ -34,3 +34,10 @@ Als Regis möchte ich zusätzlich ...
 ## Sonstige Anmerkungen:
 * Touren werden dynamisch / automatisch erstellt
 * Je mehr guten Content ich hochlade, umso höher werden meine Beiträge gerankt
+
+### Posting-Anfrage Prozess
+* Regis stellt Anfrage indem er einen Ort auf der Karte markiert und eine Beschreibung dazu angibt
+* alle User, die sich auf die Seite begeben, können mit Ihrer IP Adresse auf die örtliche Nähe zu der Anfrage geprüft werden
+* allen Usern in der Nähe (NoName + Regis) wird die Anfrage gezeigt
+* User posten den jeweiligen Content der angegefragt wurde
+* Anfragender ist happy
