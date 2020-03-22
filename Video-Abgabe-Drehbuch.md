@@ -12,7 +12,7 @@ Sprecher **B** (während die Animation läuft):
 > Aufgrund von Covid-19 und der erhöhten Ansteckungsgefahr wird es auf unabsehbare Zeit nicht mehr möglich sein, die eigenen Liebslingsorte zu besuchen, Ausflüge zu machen oder in den Urlaub zu fahren. Die fehlenden Reize und die Abwechslung führen bei vielen zu Frust und Unausgeglichenheit. 
 
 Sprecher **A** (während die Anmination läuft):
->  [apicaway] ermöglicht daher virtuell zu Deinen Lieblingsorten zu springen, ohne Dich ohne andere in Gefahr zu bringen. Einfach die WebApp öffnen, Wunschziel suchen und das 360° Panorama genießen. Wer eine VR Brille hat, kann sogar vollständig abtauchen. Gibt es für Deinen Wunschort noch kein 360° Panorama, stellst Du einfach die Anfrage in die Community und wirst benachrichtigt, sobald du virtuell verreisen kannst. So ist man quasi immer nur „ein Bild entfernt“ vom Wunschort!
+>  [apicaway] ermöglicht daher virtuell zu Deinen Lieblingsorten zu springen, ohne Dich oder andere in Gefahr zu bringen. Öffne einfach die WebApp, gebe dein Wunschziel in die Suche ein und schon kannst du das 360° Panorama genießen. Wer eine VR Brille hat, kann sogar vollständig abtauchen. Gibt es für Deinen Wunschort noch kein 360° Panorama, stellst Du einfach die Anfrage in die Community und wirst benachrichtigt, sobald du virtuell verreisen kannst. So ist man quasi immer nur „ein Bild entfernt“ vom Wunschort!
 
 Sprecher **B** (entweder während oder nach der Animation):
 > Die Grundidee von [apicaway] ist dabei simpel, aber unglaublich wirkungsvoll:
