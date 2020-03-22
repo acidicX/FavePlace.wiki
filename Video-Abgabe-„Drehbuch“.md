@@ -1,0 +1,49 @@
+# Sprechtext
+
+## Aufnahme vom ganzen Team in Wherebyvideokonferenz - alle Winken - 
+
+Sprecher **A** (während man alle nacheinander im Videochat winken sieht):
+> Hallo Zusammen, wir sind Carsten, Bene, Birte, Bitu, Caro, Cele, Christopher, Leo, Martin und Niko und zusammen sind wir [apicaway]! Wir haben für Euch eine neue Lösung entwickelt, mit der man trotz Ausgangsbeschränkungen Ausflüge und Reisen überall hin machen kann.
+
+***
+## Überblendung zur Animation
+
+Sprecher **B** (während die Animation läuft):
+> Aufgrund von Covid-19 und der erhöhten Ansteckungsgefahr wird es auf unabsehbare Zeit nicht mehr möglich sein, die eigenen Liebslingsorte zu besuchen, Ausflüge zu machen oder in den Urlaub zu fahren. Die fehlenden Reize und die Abwechslung führen bei vielen zu Frust und Unausgeglichenheit. 
+
+Sprecher **A** (während die Anmination läuft):
+>  [apicaway] ermöglicht daher virtuell zu Deinen Lieblingsorten zu springen, ohne Dich ohne andere in Gefahr zu bringen. Einfach die WebApp öffnen, Wunschziel suchen und das 360° Panorama genießen. Wer eine VR Brille hat, kann sogar vollständig abtauchen. Gibt es für Deinen Wunschort noch kein 360° Panorama, stellst Du einfach die Anfrage in die Community und wirst benachrichtigt, sobald du virtuell verreisen kannst. So ist man quasi immer nur „ein Bild entfernt“ vom Wunschort!
+
+Sprecher **B** (entweder während oder nach der Animation):
+> Die Grundidee von [apicaway] ist dabei simpel, aber unglaublich kraftvoll:
+Jeder Mensch lebt an einem anderen Ort und hat je nach Ausmaß der Ausgangsbeschränkung einen unterschiedlichen Bewegungsradius. So können wir 360° Panoramen von den unterschiedlichsten Orten in der WebApp sammeln und wieder zur Verfügung stellen - ganz ohne die Ausgangsbeschränkungen zu verletzen und ohne Ansteckungen zu riskieren.
+
+***
+## Click-Dummy
+
+Sprecher **A** (während Video vom Click Dummy):
+> [apicaway] kann auch ohne Registrierung direkt benutzt werden. Einfach direkt nach dem Wunschziel suchen ..
+
+Sprecher **B** (während Suche):
+> hmm... ich würde am liebsten nach Wolfsburg ins Phaeno
+
+Sprecher **A**:
+> auf die Couch liegen und das 360° Panorama genießen und als Liebslingsort speichern.
+
+Sprecher **B** (Request):
+> Oh eine Anfrage aus der Community. Jemand würde gern in den Park zwei Straßen weiter. Ich mache kurz das Bild und lade es hoch. Viel Spaß damit!
+
+***
+## Screencast Prototyp
+
+Sprecher **A** (Screencast vom Prototyp):
+> Unsere Vision ist es, dass die App weltweit genutzt werden kann und sehr viele Leute Panoramen und Videos teilen.
+
+Sprecher **B**:
+> Während des Hackathons haben wir einen lauffähigen Prototypen erstellt, in dem man in die ersten Wunschziele springen kann und eigene Bilder hochladen kann. Unsere WebApp läuft auf allen Geräten und es ist kein extra Download erforderlich. Wir haben darauf geachtet, die Benutzung so intuitiv und einfach wie möglich zu gestalten, sodass möglichst viele Leute mitmachen.
+
+***
+## Aufnahme vom ganzen Team in Whereby (alle winken):
+
+Sprecher **A**:
+> Wir sind [apicaway]. Kommt gern auf uns zu wenn ihr Fragen habt.
