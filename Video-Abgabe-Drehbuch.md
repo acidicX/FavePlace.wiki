@@ -16,7 +16,7 @@ Sprecher **A** (während die Anmination läuft):
 
 Sprecher **B** (entweder während oder nach der Animation):
 > Die Grundidee von faveplace ist dabei simpel, jedoch unglaublich wirkungsvoll:
-Jeder Mensch lebt an einem anderen Ort und hat je nach Ausmaß der Ausgangsbeschränkung einen unterschiedlichen Bewegungsradius. So können wir 360° Panoramen von den unterschiedlichsten Orten in der WebApp sammeln und wieder zur Verfügung stellen.
+Jeder Mensch ist woanders Zuhause und die App sammelt Panoramen von überall auf der Welt. 
 
 ***
 ## Screencast
