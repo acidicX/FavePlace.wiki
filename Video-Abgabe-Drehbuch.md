@@ -12,16 +12,16 @@ Sprecher **B** (während die Animation läuft):
 > Aufgrund von Covid-19 und der erhöhten Ansteckungsgefahr wird es auf unabsehbare Zeit nicht mehr möglich sein, die eigenen Liebslingsorte zu besuchen, Ausflüge zu machen oder in den Urlaub zu fahren. Die fehlenden Reize und die Abwechslung führen bei vielen zu Frust und Unausgeglichenheit. 
 
 Sprecher **A** (während die Anmination läuft):
->  faveplace ermöglicht daher virtuell zu Deinen Lieblingsorten zu reisen, ohne Dich oder andere in Gefahr zu bringen. Öffne einfach die WebApp, gebe dein Wunschziel in die Suche ein und schon kannst du das 360° Panorama genießen. Mit einer VR Brille kannst Du sogar vollständig abtauchen. Gibt es für Deinen Wunschort noch kein 360° Panorama, stellst Du einfach eine Anfrage in die Community und wirst benachrichtigt, sobald ein Panorama deines Wunschortes hochgeladen wurde. So bist Du immer nur einen KLick von Deinem Wunschort entfernt!
+>  faveplace ermöglicht daher virtuell zu Deinen Lieblingsorten zu reisen, ohne Dich oder andere in Gefahr zu bringen. Öffne einfach die WebApp, gebe dein Wunschziel in die Suche ein und schon kannst du das 360° Panorama genießen. Gibt es für Deinen Wunschort noch kein 360° Panorama, stellst Du einfach eine Anfrage in die Community und wirst benachrichtigt, sobald ein Panorama deines Wunschortes hochgeladen wurde. So bist Du immer nur einen Klick von Deinem Wunschort entfernt!
 
 Sprecher **B** (entweder während oder nach der Animation):
 > Die Grundidee von faveplace ist dabei simpel, jedoch unglaublich wirkungsvoll:
-Jeder Mensch lebt an einem anderen Ort und hat je nach Ausmaß der Ausgangsbeschränkung einen unterschiedlichen Bewegungsradius. So können wir 360° Panoramen von den unterschiedlichsten Orten in der WebApp sammeln und wieder zur Verfügung stellen - ganz ohne die Ausgangsbeschränkungen zu verletzen und ohne Ansteckungen zu riskieren.
+Jeder Mensch lebt an einem anderen Ort und hat je nach Ausmaß der Ausgangsbeschränkung einen unterschiedlichen Bewegungsradius. So können wir 360° Panoramen von den unterschiedlichsten Orten in der WebApp sammeln und wieder zur Verfügung stellen.
 
 ***
-## Click-Dummy
+## Screencast
 
-Sprecher **A** (während Video vom Click Dummy):
+Sprecher **A**:
 > faveplace kann auch ohne Registrierung direkt genutzt werden. Einfach direkt nach dem Wunschziel suchen ..
 
 Sprecher **B** (während Suche):
