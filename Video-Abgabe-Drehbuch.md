@@ -3,7 +3,7 @@
 ## Aufnahme vom ganzen Team in Wherebyvideokonferenz - alle Winken - 
 
 Sprecher **A** (während man alle nacheinander im Videochat winken sieht):
-> Hallo Zusammen, wir sind Carsten, Bene, Birte, Bitu, Caro, Cele, Christopher, Leo, Martin und Niko und zusammen sind wir [apicaway]! Wir haben für Euch eine spannende Lösung entwickelt, mit der man trotz Ausgangsbeschränkungen Ausflüge und Reisen überall hin unternehmen kann.
+> Hallo Zusammen, wir sind Carsten, Bene, Birte, Bitu, Caro, Cele, Christopher, Leo, Martin und Niko und zusammen sind wir [apicaway]! Wir haben eine spannende Lösung entwickelt, die es euch trotz Ausgangsbeschränkungen ermöglicht, Ausflüge und Reisen durch die ganze Welt zu unternehmen.
 
 ***
 ## Überblendung zur Animation
