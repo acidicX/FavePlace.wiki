@@ -15,14 +15,14 @@ Sprecher **A** (während die Anmination läuft):
 >  [apicaway] ermöglicht daher virtuell zu Deinen Lieblingsorten zu springen, ohne Dich oder andere in Gefahr zu bringen. Öffne einfach die WebApp, gebe dein Wunschziel in die Suche ein und schon kannst du das 360° Panorama genießen. Mit einer VR Brille kannst Du sogar vollständig abtauchen. Gibt es für Deinen Wunschort noch kein 360° Panorama, stellst Du einfach eine Anfrage in die Community und wirst benachrichtigt, sobald ein Panorama deines Wunschortes hochgeladen wurde. So bist Du immer nur „ein Bild“ von Deinem Wunschort entfernt!
 
 Sprecher **B** (entweder während oder nach der Animation):
-> Die Grundidee von [apicaway] ist dabei simpel, aber unglaublich wirkungsvoll:
+> Die Grundidee von [apicaway] ist dabei simpel, jedoch unglaublich wirkungsvoll:
 Jeder Mensch lebt an einem anderen Ort und hat je nach Ausmaß der Ausgangsbeschränkung einen unterschiedlichen Bewegungsradius. So können wir 360° Panoramen von den unterschiedlichsten Orten in der WebApp sammeln und wieder zur Verfügung stellen - ganz ohne die Ausgangsbeschränkungen zu verletzen und ohne Ansteckungen zu riskieren.
 
 ***
 ## Click-Dummy
 
 Sprecher **A** (während Video vom Click Dummy):
-> [apicaway] kann auch ohne Registrierung direkt benutzt werden. Einfach direkt nach dem Wunschziel suchen ..
+> [apicaway] kann auch ohne Registrierung direkt genutzt werden. Einfach direkt nach dem Wunschziel suchen ..
 
 Sprecher **B** (während Suche):
 > hmm... ich würde am liebsten nach Wolfsburg ins Phaeno
@@ -40,7 +40,7 @@ Sprecher **A** (Screencast vom Prototyp):
 > Unsere Vision ist es, dass die App weltweit genutzt werden kann und sehr viele Leute Panoramen und Videos teilen.
 
 Sprecher **B**:
-> Während des Hackathons haben wir einen lauffähigen Prototypen erstellt, in dem man in die ersten Wunschziele springen kann und eigene Bilder hochladen kann. Unsere WebApp läuft auf allen Geräten und es ist kein extra Download erforderlich. Wir haben darauf geachtet, die Benutzung so intuitiv und einfach wie möglich zu gestalten, sodass möglichst viele Leute mitmachen können.
+> Während des Hackathons haben wir einen lauffähigen Prototypen entwickelt, in welchem man in die ersten Wunschziele springen und eigene Bilder hochladen kann. Unsere WebApp läuft auf allen internetfähigen Geräten und muss nicht erst heruntergeladen werden. Wir haben darauf geachtet, die Benutzung so intuitiv und einfach wie möglich zu gestalten, sodass möglichst viele Leute mitmachen können.
 
 ***
 ## Aufnahme vom ganzen Team in Whereby (alle winken):
